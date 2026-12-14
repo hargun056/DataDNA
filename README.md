@@ -2,6 +2,8 @@
 
 Intelligent Dataset Quality and Anomaly Detection System
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white)](https://datadna.streamlit.app/)
+
 ## Overview
 
 DataDNA is a Python-based application designed to analyze
