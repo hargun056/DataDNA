@@ -14,6 +14,32 @@ recommendations for improving data quality.
 The application provides an interactive dashboard built
 using Streamlit.
 
+## Application Preview
+
+### Home
+
+![DataDNA Home](screenshots/home.png)
+
+### Dataset Overview
+
+![Dataset Overview](screenshots/overview.png)
+
+### Data Quality Analysis
+
+![Data Quality Analysis](screenshots/quality.png)
+
+### Machine Learning Anomaly Detection
+
+![Anomaly Detection](screenshots/anomaly.png)
+
+### PCA Visualization
+
+![PCA Visualization](screenshots/pca.png)
+
+### Dataset Readiness and Reports
+
+![Readiness Assessment](screenshots/readiness.png)
+
 ## Features
 
 - CSV and Excel file support
