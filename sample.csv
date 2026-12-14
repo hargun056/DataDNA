@@ -1,0 +1,13 @@
+Name,Age,Gender,Income,City,Purchased
+Alice,25,Female,35000,Delhi,1
+Bob,30,Male,45000,Mumbai,0
+Charlie,,Male,52000,Delhi,1
+alice,25,female,35000,delhi,1
+David,28,Male,,Chandigarh,0
+Bob,30,Male,45000,Mumbai,0
+Emma,150,Female,950000,Delhi,1
+Frank,22,Male,28000,Ludhiana,0
+Grace,26,Female,42000,Mumbai,1
+Henry,31,Male,48000,Delhi,0
+Isha,,Female,39000,Ludhiana,1
+Jack,29,male,46000,Chandigarh,0
